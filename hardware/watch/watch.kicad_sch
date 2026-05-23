@@ -14524,10 +14524,6 @@
 		(uuid "6b1f009b-36b0-46e3-91b6-66a08d655119")
 	)
 	(no_connect
-		(at 307.34 217.17)
-		(uuid "74140364-747c-42c2-9cbc-62f059e2bf45")
-	)
-	(no_connect
 		(at 307.34 209.55)
 		(uuid "77073ad7-ddb0-4652-b2b8-21a03c4571f2")
 	)
@@ -14626,10 +14622,6 @@
 	(no_connect
 		(at 368.3 186.69)
 		(uuid "dfd1fec9-51c6-40c5-9a4d-c083a12c074d")
-	)
-	(no_connect
-		(at 307.34 219.71)
-		(uuid "ea10a3b4-27f8-46c9-9276-d548cae83848")
 	)
 	(no_connect
 		(at 368.3 232.41)
@@ -15973,6 +15965,16 @@
 	)
 	(wire
 		(pts
+			(xy 383.54 231.14) (xy 383.54 232.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f424bb9-df07-454a-b281-039641ec1048")
+	)
+	(wire
+		(pts
 			(xy 306.07 168.91) (xy 307.34 168.91)
 		)
 		(stroke
@@ -17243,6 +17245,16 @@
 	)
 	(wire
 		(pts
+			(xy 383.54 209.55) (xy 383.54 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f17cea62-661e-47c1-98f1-0fd2dfa1808c")
+	)
+	(wire
+		(pts
 			(xy 29.21 266.7) (xy 29.21 261.62)
 		)
 		(stroke
@@ -17654,6 +17666,30 @@
 			)
 		)
 	)
+	(global_label "RESERVE_1"
+		(shape input)
+		(at 383.54 209.55 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "15a52a2f-a9e8-46ed-afe3-6c3f16859831")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 383.54 196.1026 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "TFT_DC"
 		(shape input)
 		(at 307.34 227.33 180)
@@ -17699,6 +17735,30 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+	)
+	(global_label "RESERVE_1"
+		(shape input)
+		(at 307.34 217.17 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1cfc07d4-b7d6-43c0-8ec0-573cd92f64dc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 293.8926 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 	)
@@ -17811,6 +17871,30 @@
 		(uuid "2bbaa3c1-fce9-456d-80e0-8c7b9814f307")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 38.1386 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "RESERVE_2"
+		(shape input)
+		(at 307.34 219.71 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "2d80c340-293e-4214-89c7-a225d5c1d256")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 293.8926 219.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19211,6 +19295,30 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(global_label "RESERVE_2"
+		(shape input)
+		(at 383.54 231.14 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "bbca5cbb-48fa-4bc2-8c30-f2167f7702a6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 383.54 217.6926 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 	)
@@ -22406,6 +22514,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C5662524"
+			(at 160.02 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "11"
 			(uuid "72b0eede-8e82-4e04-8d88-0682b850f7b0")
 		)
@@ -23295,6 +23414,85 @@
 			(project "watch"
 				(path "/ae0dcedf-eaca-4ee6-992b-4e4b0b614507"
 					(reference "#PWR064")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 383.54 237.49 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4a82c2f0-f21e-458b-b494-a865b6827866")
+		(property "Reference" "J10"
+			(at 386.08 236.2199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 386.08 238.7599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 383.54 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 383.54 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e44bd83d-ae86-4fcb-9a98-d66d07850313")
+		)
+		(instances
+			(project "watch"
+				(path "/ae0dcedf-eaca-4ee6-992b-4e4b0b614507"
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -24869,6 +25067,17 @@
 				)
 			)
 		)
+		(property "LCSC Part" "C2846887"
+			(at 31.75 201.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "25edacb4-804d-44ec-bfd6-c0d834b4b649")
 		)
@@ -25110,6 +25319,17 @@
 					(size 1.27 1.27)
 				)
 				(justify bottom)
+			)
+		)
+		(property "LCSC Part" "C5344734"
+			(at 73.66 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "12"
@@ -31704,6 +31924,85 @@
 			(project "watch"
 				(path "/ae0dcedf-eaca-4ee6-992b-4e4b0b614507"
 					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x01")
+		(at 383.54 215.9 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d6870b6e-0f24-491e-bb1a-5262288b57be")
+		(property "Reference" "J8"
+			(at 386.08 214.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Conn_01x01"
+			(at 386.08 217.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_Wire:SolderWirePad_1x01_SMD_1x2mm"
+			(at 383.54 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 383.54 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 383.54 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7fd0e27b-382a-4f0b-b949-1b868dfc2976")
+		)
+		(instances
+			(project "watch"
+				(path "/ae0dcedf-eaca-4ee6-992b-4e4b0b614507"
+					(reference "J8")
 					(unit 1)
 				)
 			)
